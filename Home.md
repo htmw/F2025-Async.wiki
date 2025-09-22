@@ -70,6 +70,10 @@ By using this app, people will become more knowledgeable about local music scene
 
 ### Product Personas
 
+* [DJ Two-Tone](https://github.com/htmw/F2025-Async/blob/main/blob/personas/DJ-Two-Tone.png)
+* [Tobi](https://github.com/htmw/F2025-Async/blob/main/blob/personas/Tobi.png)
+* [Glen](https://github.com/htmw/F2025-Async/blob/main/blob/personas/Glen.png)
+
 ## User Stories w/ Acceptance Criteria
 
 ## Application Test Cases
