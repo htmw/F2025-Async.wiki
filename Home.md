@@ -66,6 +66,8 @@ By using this app, people will become more knowledgeable about local music scene
 
 ## Diagrams
 
+* [High-Level Diagram](https://github.com/htmw/F2025-Async/blob/main/blob/diagrams/For-You-Draft-Diagram.drawio-Color.png)
+
 ## Additional Project Artifacts
 
 ### Product Personas
