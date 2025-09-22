@@ -32,4 +32,44 @@ By using this app, people will become more knowledgeable about local music scene
 
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;&nbsp;&nbsp;                                                                                                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" title="Python" width="120" height="120"/>&nbsp;&nbsp;&nbsp;&nbsp;                                                                       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" title="Typescript" width="120" height="120"/>                                                                                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" title="React" width="120" height="120" />
-          
+
+# Team Cache Me If You Can - Fall 2025 Deliverables
+
+## Presentations (Sprint Reviews)
+### Sprint 0
+
+0a.
+0b.
+
+### Sprint 1
+
+1a.
+1b.
+
+### Sprint 2
+
+2a.
+2b.
+
+### Sprint 3
+
+3a.
+3b.
+
+## Sprint Burndown Charts and Completed Tasks
+
+## Sprint Planning
+
+## Retrospectives
+
+## Team Working Agreement
+
+## Diagrams
+
+## Additional Project Artifacts
+
+### Product Personas
+
+## User Stories w/ Acceptance Criteria
+
+## Application Test Cases
