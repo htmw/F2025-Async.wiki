@@ -1,5 +1,35 @@
-# Curated By You For You
+# Curated By You For You - Pace University Capstone Project
 
-## Project Description
+***
+
+# Project Description
 
 "Curated By You For You" is a web application that connects and exposes users to various artist of certain locations and genres. If a you want to see the hottest pop bands in Nepal, or they want to experience the sounds of the Berlin EDM scene, for you by you is able to give you a glimpse within these music scenes without the need for asking Reddit. "Curated By You For You" is your number one source for getting a glimpse of all the different musical taste the world has to offer. 
+
+
+***
+
+# Team Cache Me If You Can Members
+
+
+
+***
+
+# Project Design
+
+Curated By You, For You is a web application that helps people discover music and artists based on location.
+For: musicians, fans, and music industry professionals
+Who: want to be discovered, discover others, and stay connected with trends in local music scenes
+What It Does
+Curated By You, For You searches for information about local artists and organizes it by genre and location, so users can make meaningful local discoveries.
+Benefit Outcomes
+By using this app, people will become more knowledgeable about local music scenes, discover new bands they enjoy, and help smaller musicians grow larger fanbases.
+
+***
+
+# Languages and Tools
+
+
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;&nbsp;&nbsp;                                                                                                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" title="Python" width="120" height="120"/>&nbsp;&nbsp;&nbsp;&nbsp;                                                                       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" title="Typescript" width="120" height="120"/>                                                                                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" title="React" width="120" height="120" />
+          
