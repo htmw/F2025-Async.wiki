@@ -38,25 +38,30 @@ By using this app, people will become more knowledgeable about local music scene
 ## Presentations (Sprint Reviews)
 ### Sprint 0
 
-0a.
-0b.
+0a.[Sprint 0 Presentation](https://www.youtube.com/watch?v=liUxGIDaMvk)
+<br>
+0b.[Sprint 0 Retro](https://www.youtube.com/watch?v=p6rwPBtJAFs)
 
 ### Sprint 1
 
-1a.
+1a.[Sprint 1 Planning](https://www.youtube.com/watch?v=k76A3gs9IYo)
+<br>
 1b.
 
 ### Sprint 2
 
 2a.
+<br>
 2b.
 
 ### Sprint 3
 
 3a.
+<br>
 3b.
 
 ## Sprint Burndown Charts and Completed Tasks
+[Sprint Epic Deliverables Timeline](https://github.com/htmw/F2025-Async/blob/main/blob/Agile/Sprint-Deliverables.png)
 
 ## Sprint Planning
 
