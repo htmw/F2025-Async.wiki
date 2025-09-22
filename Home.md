@@ -36,6 +36,7 @@ By using this app, people will become more knowledgeable about local music scene
 # Team Cache Me If You Can - Fall 2025 Deliverables
 
 ## Presentations (Sprint Reviews)
+
 ### Sprint 0
 
 0a.[Sprint 0 Presentation](https://www.youtube.com/watch?v=liUxGIDaMvk)
@@ -66,6 +67,7 @@ By using this app, people will become more knowledgeable about local music scene
 ## Sprint Planning
 
 ## Retrospectives
+* [Sprint 0 Retro board](https://github.com/htmw/F2025-Async/blob/main/blob/Agile/Retros/Sprint0-Retro.png)
 
 ## Team Working Agreement
 
