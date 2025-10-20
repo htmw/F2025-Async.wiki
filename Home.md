@@ -62,11 +62,15 @@ By using this app, people will become more knowledgeable about local music scene
 
 1a.[Sprint 1 Planning](https://www.youtube.com/watch?v=k76A3gs9IYo)
 <br>
-1b.
+1b.[Sprint 1 Presentation](https://www.youtube.com/watch?v=blSqIJ_xZaY)
+<br>
+1c.[Sprint 1 Retro](https://www.youtube.com/watch?v=Rpu-Byml908)
+<br>
+1d.[Sprint 1 Demo](https://www.youtube.com/watch?v=CtXysQn8Bec)
 
 ### Sprint 2
 
-2a.
+2a.[Sprint 2 Planning](https://www.youtube.com/watch?v=eWqo9yr-zl0)
 <br>
 2b.
 
