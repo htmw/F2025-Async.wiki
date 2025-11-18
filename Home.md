@@ -97,8 +97,6 @@ By using this app, people will become more knowledgeable about local music scene
 ## Sprint Burndown Charts and Completed Tasks
 [Sprint Epic Deliverables Timeline](https://github.com/htmw/F2025-Async/blob/main/blob/Agile/Sprint-Deliverables.png)
 
-## Sprint Planning
-
 ## Retrospectives
 * [Sprint 0 Retro board](https://github.com/htmw/F2025-Async/blob/main/blob/Agile/Retros/Sprint0-Retro.png)
 
