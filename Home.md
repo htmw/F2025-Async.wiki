@@ -55,7 +55,7 @@ By using this app, people will become more knowledgeable about local music scene
 ### Sprint 0
 
 0a.[Sprint 0 Presentation](https://www.youtube.com/watch?v=liUxGIDaMvk)
-| [Download Slides](https://docs.google.com/presentation/d/1vyYDT4j7Tg0n1Znx78bQDTFQ7KYqvMrt/edit?usp=drive_link&ouid=114123570927856263041&rtpof=true&sd=true) | [Download Video](https://drive.google.com/file/d/1nbK7K081bJYYR8fSvzKz-GSlqKX677Iq/view?usp=drive_link)
+| [Download Slides](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%200%20(Sprint%200)%20Presentation.pptx) | [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%200%20(Sprint%200)%20Presentation.pdf)| [Download Video](https://drive.google.com/file/d/1nbK7K081bJYYR8fSvzKz-GSlqKX677Iq/view?usp=drive_link)
 <br>
 0b.[Sprint 0 Retro](https://www.youtube.com/watch?v=p6rwPBtJAFs)
 | [Download Video](https://drive.google.com/file/d/1DBzGIXeMZMclDtLPIaHKslTFNaaOIfk7/view?usp=drive_link)
@@ -65,7 +65,7 @@ By using this app, people will become more knowledgeable about local music scene
 | [Download Video](https://drive.google.com/file/d/1vn886MOqwCnBNSH8FrWVfTZ9pWtSXmTP/view?usp=drive_link)
 <br>
 1b.[Sprint 1 Presentation](https://www.youtube.com/watch?v=blSqIJ_xZaY)
-| [Download Slides](https://docs.google.com/presentation/d/1PwHBrRx0cLgZ2ZLXehRjEVt_9dlob1ll/edit?usp=drive_link&ouid=114123570927856263041&rtpof=true&sd=true) | [Download Video](https://drive.google.com/file/d/17PGwCEQtUwZVn2FdSBIP2xn4u4XMxonA/view?usp=drive_link)
+| [Download Slides](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%201%20(Sprint%201)%20Presentation.pptx) | [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%201%20(Sprint%201)%20Presentation.pdf) | [Download Video](https://drive.google.com/file/d/17PGwCEQtUwZVn2FdSBIP2xn4u4XMxonA/view?usp=drive_link)
 <br>
 1c.[Sprint 1 Retro](https://www.youtube.com/watch?v=Rpu-Byml908)
 | [Download Video](https://drive.google.com/file/d/1nKu0g1Ufp0dx6B6fNnNGByuPTViZfiNy/view?usp=drive_link)
@@ -79,7 +79,7 @@ By using this app, people will become more knowledgeable about local music scene
 | [Download Video](https://drive.google.com/file/d/1_10eVShqC-J1Rx9HsQ7ITDWWUpEQImvf/view?usp=drive_link)
 <br>
 2b.[Sprint 2 Presentation](https://www.youtube.com/watch?v=TuJamzJtRWs)
-| [Download Slides](https://docs.google.com/presentation/d/1Rx3Frca0P1c4dxgLVgDtP0f0nwoCo7em/edit?usp=drive_link&ouid=114123570927856263041&rtpof=true&sd=true) | [Download Video](https://drive.google.com/file/d/1NRY6v_WxZ2hirIUn3j-VbzQkEnVbxamC/view?usp=drive_link)
+| [Download Slides](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%202%20(Sprint%202)%20Presentation.pptx) | [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%202%20(Sprint%202)%20Presentation.pdf) | [Download Video](https://drive.google.com/file/d/1NRY6v_WxZ2hirIUn3j-VbzQkEnVbxamC/view?usp=drive_link)
 <br>
 2c.[Sprint 2 Retro](https://www.youtube.com/watch?v=kiA2MUnOa-o)
 | [Download Video](https://drive.google.com/file/d/1YWdZz7w1gCxujDu3PUEIvL1DFgoYNMzz/view?usp=drive_link)
