@@ -55,42 +55,42 @@ By using this app, people will become more knowledgeable about local music scene
 ### Sprint 0
 
 0a.[Sprint 0 Presentation](https://www.youtube.com/watch?v=liUxGIDaMvk)
-| [Download Slides](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%200%20(Sprint%200)%20Presentation.pptx) | [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%200%20(Sprint%200)%20Presentation.pdf)| [Download Video](https://drive.google.com/file/d/1nbK7K081bJYYR8fSvzKz-GSlqKX677Iq/view?usp=drive_link)
+| [Download Slides](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%200%20(Sprint%200)%20Presentation.pptx) | [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%200%20(Sprint%200)%20Presentation.pdf)| [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_0_Presentation.mp4)
 <br>
 0b.[Sprint 0 Retro](https://www.youtube.com/watch?v=p6rwPBtJAFs)
-| [Download Video](https://drive.google.com/file/d/1DBzGIXeMZMclDtLPIaHKslTFNaaOIfk7/view?usp=drive_link)
+| [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_0_Retro.mp4)
 ### Sprint 1
 
 1a.[Sprint 1 Planning](https://www.youtube.com/watch?v=k76A3gs9IYo)
-| [Download Video](https://drive.google.com/file/d/1vn886MOqwCnBNSH8FrWVfTZ9pWtSXmTP/view?usp=drive_link)
+| [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_1_Planning.mp4)
 <br>
 1b.[Sprint 1 Presentation](https://www.youtube.com/watch?v=blSqIJ_xZaY)
-| [Download Slides](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%201%20(Sprint%201)%20Presentation.pptx) | [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%201%20(Sprint%201)%20Presentation.pdf) | [Download Video](https://drive.google.com/file/d/17PGwCEQtUwZVn2FdSBIP2xn4u4XMxonA/view?usp=drive_link)
+| [Download Slides](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%201%20(Sprint%201)%20Presentation.pptx) | [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%201%20(Sprint%201)%20Presentation.pdf) | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_1_Presentation.mov)
 <br>
 1c.[Sprint 1 Retro](https://www.youtube.com/watch?v=Rpu-Byml908)
-| [Download Video](https://drive.google.com/file/d/1nKu0g1Ufp0dx6B6fNnNGByuPTViZfiNy/view?usp=drive_link)
+| [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_1_Retro.mov)
 <br>
 1d.[Sprint 1 Demo](https://www.youtube.com/watch?v=CtXysQn8Bec)
-| [Download Video](https://drive.google.com/file/d/1U6mw-ysTQLR_fRfxJe8wLzaDzFIpN8lI/view?usp=drive_link)
+| [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_1_Demo.mp4)
 
 ### Sprint 2
 
 2a.[Sprint 2 Planning](https://www.youtube.com/watch?v=eWqo9yr-zl0)
-| [Download Video](https://drive.google.com/file/d/1_10eVShqC-J1Rx9HsQ7ITDWWUpEQImvf/view?usp=drive_link)
+| [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_2_Planning.mp4)
 <br>
 2b.[Sprint 2 Presentation](https://www.youtube.com/watch?v=TuJamzJtRWs)
-| [Download Slides](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%202%20(Sprint%202)%20Presentation.pptx) | [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%202%20(Sprint%202)%20Presentation.pdf) | [Download Video](https://drive.google.com/file/d/1NRY6v_WxZ2hirIUn3j-VbzQkEnVbxamC/view?usp=drive_link)
+| [Download Slides](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%202%20(Sprint%202)%20Presentation.pptx) | [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%202%20(Sprint%202)%20Presentation.pdf) | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_2_Presentation.mp4)
 <br>
 2c.[Sprint 2 Retro](https://www.youtube.com/watch?v=kiA2MUnOa-o)
-| [Download Video](https://drive.google.com/file/d/1YWdZz7w1gCxujDu3PUEIvL1DFgoYNMzz/view?usp=drive_link)
+| [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_2_Retro.mp4)
 <br>
 2d.[Sprint 2 Demo](https://www.youtube.com/watch?v=FLHumiObUTU)
-| [Download Video](https://drive.google.com/file/d/1EKPLiY8S7lgPbUzbChTNGFXg81gNKK4z/view?usp=drive_link)
+| [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_2_Demo.mp4)
 
 ### Sprint 3
 
 3a.[Sprint 3 Planning](https://www.youtube.com/watch?v=TikTvlgdGZc)
-| [Download Video](https://drive.google.com/file/d/1PnzUlvDE_vpmg0wybOH5BBVlkya5-3b7/view?usp=drive_link)
+| [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_3_Planning.mp4)
 <br>
 3b.
 
