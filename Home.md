@@ -99,6 +99,8 @@ By using this app, people will become more knowledgeable about local music scene
 
 ## Retrospectives
 * [Sprint 0 Retro board](https://github.com/htmw/F2025-Async/blob/main/blob/Agile/Retros/Sprint0-Retro.png)
+* [Sprint 1 Retro board](https://github.com/htmw/F2025-Async/blob/main/blob/Agile/Retros/Sprint1-Retro.png)
+* [Sprint 2 Retro board](https://github.com/htmw/F2025-Async/blob/main/blob/Agile/Retros/Sprint2-Retro.png)
 
 ## Team Working Agreement
 
