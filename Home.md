@@ -6,11 +6,9 @@
 
 "Curated By You For You" is a web application that connects and exposes users to various artist of certain locations and genres. If a you want to see the hottest pop bands in Nepal, or they want to experience the sounds of the Berlin EDM scene, for you by you is able to give you a glimpse within these music scenes without the need for asking Reddit. "Curated By You For You" is your number one source for getting a glimpse of all the different musical taste the world has to offer. 
 
-
 ***
 
 # Team Cache Me If You Can Members
-
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -25,8 +23,6 @@
     <td align="center" valign="center"><img src="https://github.com/htmw/F2025-Async/blob/main/blob/images/Ben" width="270" height="300"><br />Benjamin Smith(<a href="mailto:bs12253n@pace.edu">bs12253n@pace.edu</a>)(<a href="https://github.com/benji0295">benji0295</a>)</td>
   </tr>
 </table>
-
-
 
 ***
 
@@ -83,52 +79,64 @@ By using this app, people will become more knowledgeable about local music scene
 
 # Team Cache Me If You Can - Fall 2025 Deliverables
 
+## Final MVP Demo
+- [Watch the Final Demo Here!](https://youtu.be/VsomjjXjxf4)
+| [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_3_Final_Demo.mp4)
+
+## Application Manuals
+
+### User Manual
+
+### Deployment Manual
+
+### Technical Paper
+
+### API Documentation
+
 ## Presentations (Sprint Reviews)
 
 ### Sprint 0
-
-0a.[Sprint 0 Presentation](https://www.youtube.com/watch?v=liUxGIDaMvk)
+- [Sprint 0 Presentation](https://www.youtube.com/watch?v=liUxGIDaMvk)
 | [Download Slides](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%200%20(Sprint%200)%20Presentation.pptx) | [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%200%20(Sprint%200)%20Presentation.pdf)| [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_0_Presentation.mp4)
-<br>
-0b.[Sprint 0 Retro](https://www.youtube.com/watch?v=p6rwPBtJAFs)
+- [Sprint 0 Retro](https://www.youtube.com/watch?v=p6rwPBtJAFs)
 | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_0_Retro.mp4)
-### Sprint 1
 
-1a.[Sprint 1 Planning](https://www.youtube.com/watch?v=k76A3gs9IYo)
+### Sprint 1
+- [Sprint 1 Planning](https://www.youtube.com/watch?v=k76A3gs9IYo)
 | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_1_Planning.mp4)
-<br>
-1b.[Sprint 1 Presentation](https://www.youtube.com/watch?v=blSqIJ_xZaY)
+- [Sprint 1 Presentation](https://www.youtube.com/watch?v=blSqIJ_xZaY)
 | [Download Slides](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%201%20(Sprint%201)%20Presentation.pptx) | [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%201%20(Sprint%201)%20Presentation.pdf) | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_1_Presentation.mov)
-<br>
-1c.[Sprint 1 Retro](https://www.youtube.com/watch?v=Rpu-Byml908)
+- [Sprint 1 Retro](https://www.youtube.com/watch?v=Rpu-Byml908)
 | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_1_Retro.mov)
-<br>
-1d.[Sprint 1 Demo](https://www.youtube.com/watch?v=CtXysQn8Bec)
+- [Sprint 1 Demo](https://www.youtube.com/watch?v=CtXysQn8Bec)
 | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_1_Demo.mp4)
 
 ### Sprint 2
-
-2a.[Sprint 2 Planning](https://www.youtube.com/watch?v=eWqo9yr-zl0)
+- [Sprint 2 Planning](https://www.youtube.com/watch?v=eWqo9yr-zl0)
 | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_2_Planning.mp4)
-<br>
-2b.[Sprint 2 Presentation](https://www.youtube.com/watch?v=TuJamzJtRWs)
-| [Download Slides](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%202%20(Sprint%202)%20Presentation.pptx) | [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%202%20(Sprint%202)%20Presentation.pdf) | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_2_Presentation.mp4)
-<br>
-2c.[Sprint 2 Retro](https://www.youtube.com/watch?v=kiA2MUnOa-o)
+- [Sprint 2 Presentation](https://www.youtube.com/watch?v=TuJamzJtRWs)
+| [Download Slides](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%202%20(Sprint%202)%20Presentation.pptx)
+| [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%202%20(Sprint%202)%20Presentation.pdf)
+| [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_2_Presentation.mp4)
+- [Sprint 2 Retro](https://www.youtube.com/watch?v=kiA2MUnOa-o)
 | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_2_Retro.mp4)
-<br>
-2d.[Sprint 2 Demo](https://www.youtube.com/watch?v=FLHumiObUTU)
+- [Sprint 2 Demo](https://www.youtube.com/watch?v=FLHumiObUTU)
 | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_2_Demo.mp4)
 
 ### Sprint 3
-
-3a.[Sprint 3 Planning](https://www.youtube.com/watch?v=TikTvlgdGZc)
+- [Sprint 3 Planning](https://www.youtube.com/watch?v=TikTvlgdGZc)
 | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_3_Planning.mp4)
-<br>
-3b.
+- [Sprint 3 Presentation](https://youtu.be/N1dciISX9HE)
+| [Download Slides](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%203%20(Sprint%203)%20Presentation.pptx)
+| [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%203%20(Sprint%203)%20Presentation.pdf)
+| [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_3_Presentation.mp4)
+- [Sprint 3 Retro](https://youtu.be/G_dk485xfTs)
+| [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_3_Retro.mp4)
+- [Sprint 3 Final Demo](https://youtu.be/VsomjjXjxf4)
+| [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_3_Final_Demo.mp4)
 
 ## Sprint Burndown Charts and Completed Tasks
-[Sprint Epic Deliverables Timeline](https://github.com/htmw/F2025-Async/blob/main/blob/Agile/Sprint-Deliverables.png)
+- [Sprint Epic Deliverables Timeline](https://github.com/htmw/F2025-Async/blob/main/blob/Agile/Sprint-Deliverables.png)
 
 ## Retrospectives
 * [Sprint 0 Retro Board](https://github.com/htmw/F2025-Async/blob/main/blob/Agile/Retros/Sprint0-Retro.png)
@@ -138,7 +146,7 @@ By using this app, people will become more knowledgeable about local music scene
 
 ## Team Working Agreement
 
-[Download here as a PDF](https://github.com/htmw/F2025-Async/blob/main/files/Team%20Working%20Agreement.pdf)
+- [Download here as a PDF](https://github.com/htmw/F2025-Async/blob/main/files/Team%20Working%20Agreement.pdf) | 
 [Download here as a Word Doc](https://github.com/htmw/F2025-Async/blob/main/files/Team%20Working%20Agreement.docx)
 
 ## Diagrams
