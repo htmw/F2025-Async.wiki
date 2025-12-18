@@ -86,12 +86,18 @@ By using this app, people will become more knowledgeable about local music scene
 ## Application Manuals
 
 ### User Manual
+- [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/User%20Manual.pdf)
+| [Download Word Doc](https://github.com/htmw/F2025-Async/blob/main/files/User%20Manual.docx)
 
 ### Deployment Manual
+- [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Deployment%20Manual.pdf)
+| [Download Word Doc](https://github.com/htmw/F2025-Async/blob/main/files/Deployment%20Manual.docx)
 
 ### Technical Paper
 
 ### API Documentation
+- [Download REST API Documentation PDF](https://github.com/htmw/F2025-Async/blob/main/files/REST%20API.pdf)
+| [Download REST API Documentation Word Doc](https://github.com/htmw/F2025-Async/blob/main/files/REST%20API.docx)
 
 ## Presentations (Sprint Reviews)
 
