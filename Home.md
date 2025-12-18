@@ -43,10 +43,43 @@ By using this app, people will become more knowledgeable about local music scene
 ***
 
 # Languages and Tools
+<table>
+<tr>
+<td align="center" valign="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>
+</td>
+<td align="center" valign="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" title="Python" width="120" height="120"/>
+</td>
+<td align="center" valign="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" title="Typescript" width="120" height="120"/>
+</td>
+<td align="center" valign="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" title="React" width="120" height="120" />
+</td>
+<td align="center" valign="center">
+<img src="https://www.svgrepo.com/show/374167/vite.svg" title="Vite" width="120" height="120" />
+</td>
+<td align="center" valign="center">
+<img src="https://www.svgrepo.com/show/376365/docker.svg" title="Docker" width="120" height="120" />
+</td>
+<td align="center" valign="center">
+<img src="https://www.svgrepo.com/show/373306/mongodb.svg" title="MongoDB" width="120" height="120" />
+</td>
+</tr>
 
-
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;&nbsp;&nbsp;                                                                                                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" title="Python" width="120" height="120"/>&nbsp;&nbsp;&nbsp;&nbsp;                                                                       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" title="Typescript" width="120" height="120"/>                                                                                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" title="React" width="120" height="120" />
+<tr>
+<td align="center" valign="center">
+<img src="https://www.svgrepo.com/show/374171/vscode.svg" title="VSCode" width="120" height="120"/>
+</td>
+<td align="center" valign="center">
+<img src="https://www.svgrepo.com/show/452210/git.svg" title="Git" width="120" height="120"/>
+</td>
+<td align="center" valign="center">
+<img src="https://www.svgrepo.com/show/331295/atlassian.svg" title="Jira" width="120" height="120"/>
+</td>
+</tr>
+</table>
 
 # Team Cache Me If You Can - Fall 2025 Deliverables
 
@@ -104,15 +137,8 @@ By using this app, people will become more knowledgeable about local music scene
 
 ## Team Working Agreement
 
-- **Team Syncs**: The team meets twice weekly on Tuesdays at 6:00 PM EST to align on progress, barriers, and next steps. Additional meetings may be scheduled as needed.
-- **Pair Programming**: Development work is completed in pairs to encourage collaboration, shared understanding, and consistent quality.
-- **Ownership & Accountability**: If one partner is unavailable, the remaining partner is expected to continue progress, document updates, and flag risks early.
-- **Pair Flexibility**: Pairings may rotate per story or per sprint based on availability, workload, or required expertise to ensure balanced contribution.
-- **Story Readiness**: All stories must be groomed, clearly defined, and estimated before entering a sprint.
-- **Story Kickoff**: Each story requires a brief kickoff discussion (including 1–2 additional team members when appropriate) to confirm scope, acceptance criteria, and dependencies.
-- **Communication Standards**: All updates, blockers, and decisions should be communicated promptly through the agreed team channels.
-- **Quality Expectations**: Code must meet agreed standards, include basic testing where applicable, and be reviewed before completion.
-- **Respect & Collaboration**: Team members are expected to communicate respectfully, support one another, and maintain a solution-oriented mindset.
+[Download here as a PDF](https://github.com/htmw/F2025-Async/blob/main/files/Team%20Working%20Agreement.pdf)
+[Download here as a Word Doc](https://github.com/htmw/F2025-Async/blob/main/files/Team%20Working%20Agreement.docx)
 
 ## Diagrams
 
