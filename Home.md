@@ -1,10 +1,10 @@
-# Curated By You For You - Pace University Capstone Project
+# Curated For You By You - Pace University Capstone Project
 
 ***
 
 # Project Description
 
-"Curated By You For You" is a web application that connects and exposes users to various artist of certain locations and genres. If a you want to see the hottest pop bands in Nepal, or they want to experience the sounds of the Berlin EDM scene, for you by you is able to give you a glimpse within these music scenes without the need for asking Reddit. "Curated By You For You" is your number one source for getting a glimpse of all the different musical taste the world has to offer. 
+"Curated For You By You" is a web application that connects and exposes users to various artist of certain locations and genres. If a you want to see the hottest pop bands in Nepal, or they want to experience the sounds of the Berlin EDM scene, for you by you is able to give you a glimpse within these music scenes without the need for asking Reddit. "Curated By You For You" is your number one source for getting a glimpse of all the different musical taste the world has to offer. 
 
 ***
 
@@ -28,11 +28,11 @@
 
 # Project Design
 
-Curated By You, For You is a web application that helps people discover music and artists based on location.
+Curated For You, By You is a web application that helps people discover music and artists based on location.
 For: musicians, fans, and music industry professionals
 Who: want to be discovered, discover others, and stay connected with trends in local music scenes
 What It Does
-Curated By You, For You searches for information about local artists and organizes it by genre and location, so users can make meaningful local discoveries.
+Curated For You, By You searches for information about local artists and organizes it by genre and location, so users can make meaningful local discoveries.
 Benefit Outcomes
 By using this app, people will become more knowledgeable about local music scenes, discover new bands they enjoy, and help smaller musicians grow larger fanbases.
 
