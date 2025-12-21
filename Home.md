@@ -80,7 +80,7 @@ By using this app, people will become more knowledgeable about local music scene
 # Team Cache Me If You Can - Fall 2025 Deliverables
 
 ## Final MVP Demo
-- [Watch the Final Demo Here!](https://youtu.be/duvuBJcCI50)
+- [Watch the Final Demo Here!](https://youtu.be/cIWjW-8eB04)
 | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_3_Final_Demo.mp4)
 
 ## Application Manuals
@@ -132,13 +132,13 @@ By using this app, people will become more knowledgeable about local music scene
 ### Sprint 3
 - [Sprint 3 Planning](https://www.youtube.com/watch?v=TikTvlgdGZc)
 | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_3_Planning.mp4)
-- [Sprint 3 Presentation](https://youtu.be/Qtm-L_Y8D_w)
+- [Sprint 3 Presentation](https://youtu.be/PzAY8sFzcSc)
 | [Download Slides](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%203%20(Sprint%203)%20Presentation.pptx)
 | [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/Cache%20Me%20If%20You%20Can%20Deliverable%203%20(Sprint%203)%20Presentation.pdf)
 | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_3_Presentation.mp4)
 - [Sprint 3 Retro](https://youtu.be/G_dk485xfTs)
 | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_3_Retro.mp4)
-- [Sprint 3 Final Demo](https://youtu.be/duvuBJcCI50)
+- [Sprint 3 Final Demo](https://youtu.be/cIWjW-8eB04)
 | [Download Video](https://github.com/htmw/F2025-Async/blob/main/files/Sprint_3_Final_Demo.mp4)
 
 ## Sprint Burndown Charts and Completed Tasks
