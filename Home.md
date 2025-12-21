@@ -170,3 +170,5 @@ By using this app, people will become more knowledgeable about local music scene
 ## User Stories w/ Acceptance Criteria
 
 ## Application Test Cases
+- [Download PDF](https://github.com/htmw/F2025-Async/blob/95e11888d3728f47eeb951f05e39bf023640a2b4/files/Application%20Test%20Cases.pdf)
+| [Download Word Doc](https://github.com/htmw/F2025-Async/blob/95e11888d3728f47eeb951f05e39bf023640a2b4/files/Application%20Test%20Cases.docx)
