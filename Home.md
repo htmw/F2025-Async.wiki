@@ -168,6 +168,8 @@ By using this app, people will become more knowledgeable about local music scene
 * [Glen](https://github.com/htmw/F2025-Async/blob/main/blob/personas/Glen.png)
 
 ## User Stories w/ Acceptance Criteria
+- [Download PDF](https://github.com/htmw/F2025-Async/blob/main/files/CFYBY%20User%20Stories%20%2B%20Acceptance%20Criteria.pdf)
+| [Download Excel](https://github.com/htmw/F2025-Async/blob/main/files/CFYBY%20User%20Stories%20%2B%20Acceptance%20Criteria.xlsx)
 
 ## Application Test Cases
 - [Download PDF](https://github.com/htmw/F2025-Async/blob/95e11888d3728f47eeb951f05e39bf023640a2b4/files/Application%20Test%20Cases.pdf)
